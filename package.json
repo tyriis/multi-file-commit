@@ -23,7 +23,7 @@
     "zx": "8.8.5"
   },
   "devDependencies": {
-    "@vercel/ncc": "0.45.0",
+    "@vercel/ncc": "0.45.1",
     "eslint": "10.17.0",
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-import-x": "4.20.4",

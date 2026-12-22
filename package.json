@@ -19,7 +19,7 @@
   "dependencies": {
     "@actions/core": "3.0.1",
     "@actions/github": "9.1.1",
-    "octokit": "5.0.5",
+    "octokit": "5.0.7",
     "zx": "8.8.5"
   },
   "devDependencies": {
